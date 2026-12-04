@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+### Bugfixes
+* On the calendar, MyAccountant's income icon was hidden behind calendar events, so on days with events you couldn't see it or hover over it for the day's income. The icon now sits in the top-right corner of the day, clear of events.
+
 ## [v1.17.1](https://github.com/jeany55/MyAccountant/releases/tag/v1.17.1)
 
 ### Bugfixes
