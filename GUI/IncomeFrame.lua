@@ -356,6 +356,13 @@ function MyAccountant:InitializeUI()
   bottomButton2:SetFrameLevel(5)
   bottomButton3:SetFrameLevel(5)
 
+  -- bottomButton3 gets its width from its LEFT/RIGHT anchors, so its own stored width stays at
+  -- the template's 40px. Clicking makes the button lay its label out against that stored width,
+  -- which wrapped two-word labels like "Clear session" onto two lines. Keep the two in step.
+  bottomButton3:SetScript("OnSizeChanged", function(self, width)
+    self:SetWidth(width)
+  end)
+
   -- Close on ESC
   table.insert(UISpecialFrames, IncomeFrame:GetName())
 

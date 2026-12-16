@@ -1761,7 +1761,7 @@ function MyAccountant:SetupAddonOptions()
         confirm = true,
         confirmText = L["option_clear_session_data_confirm"],
         func = function()
-          MyAccountant:ResetSession()
+          MyAccountant:ClearSessionAndRefresh()
         end,
       },
       linebreak2 = { type = "description", name = "", order = 2.1 },
