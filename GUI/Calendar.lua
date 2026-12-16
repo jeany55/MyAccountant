@@ -78,7 +78,19 @@ function MyAccountant:UpdateCalendar()
         dayFrame.accountantButton:SetScript("OnLeave", function()
           GameTooltip:Hide()
         end)
-        dayFrame.accountantButton:SetPoint("BOTTOMRIGHT", dayFrame, "BOTTOMRIGHT", -7, 4)
+        -- Sit above Blizzard's event buttons (siblings at the same level) so we stay visible and hoverable
+        dayFrame.accountantButton:SetFrameLevel(dayFrame:GetFrameLevel() + 2)
+      end
+
+      -- Blizzard stacks event buttons up from the bottom of the day across its full width, so the
+      -- top-right corner is the only reliably free spot. The "more events" arrow lives there when a
+      -- day has more than 4 events, so slide left of it in that case.
+      dayFrame.accountantButton:ClearAllPoints()
+      local moreEventsButton = dayFrame:GetName() and _G[dayFrame:GetName() .. "MoreEventsButton"]
+      if moreEventsButton and moreEventsButton:IsShown() then
+        dayFrame.accountantButton:SetPoint("RIGHT", moreEventsButton, "LEFT", -2, 0)
+      else
+        dayFrame.accountantButton:SetPoint("TOPRIGHT", dayFrame, "TOPRIGHT", -10, -9)
       end
 
       local profit = dataSummary.income - dataSummary.outcome
