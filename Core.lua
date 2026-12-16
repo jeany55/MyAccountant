@@ -123,7 +123,7 @@ function MyAccountant:OnInitialize()
     button1 = L["reset_gph_confirm_yes"],
     button2 = L["reset_gph_confirm_no"],
     OnAccept = function()
-      MyAccountant:ResetSession()
+      MyAccountant:ClearSessionAndRefresh()
     end,
     timeout = 0,
     whileDead = true,
@@ -439,6 +439,14 @@ function MyAccountant:PrintDebugMessage(message, ...)
   if self.db.profile.showDebugMessages == true then
     MyAccountant:Printf("|cffff0000[Debug]|r " .. message, ...)
   end
+end
+
+--- Clears session data and redraws everything that shows it, so the income panel, minimap
+--- tooltip, LDB text and info frame don't keep showing the old session until the next money change.
+function MyAccountant:ClearSessionAndRefresh()
+  MyAccountant:ResetSession()
+  MyAccountant:UpdateAllTabSummaryData()
+  MyAccountant:updateFrameIfOpen()
 end
 
 --- Updates the summary data for all tabs that need it (ldb, minimap, info frame enabled tabs)
