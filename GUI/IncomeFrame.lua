@@ -356,12 +356,10 @@ function MyAccountant:InitializeUI()
   bottomButton2:SetFrameLevel(5)
   bottomButton3:SetFrameLevel(5)
 
-  -- bottomButton3 gets its width from its LEFT/RIGHT anchors, so its own stored width stays at
-  -- the template's 40px. Clicking makes the button lay its label out against that stored width,
-  -- which wrapped two-word labels like "Clear session" onto two lines. Keep the two in step.
-  bottomButton3:SetScript("OnSizeChanged", function(self, width)
-    self:SetWidth(width)
-  end)
+  -- A button label should never wrap onto a second line
+  for _, button in ipairs({ bottomButton1, bottomButton2, bottomButton3 }) do
+    button:GetFontString():SetWordWrap(false)
+  end
 
   -- Close on ESC
   table.insert(UISpecialFrames, IncomeFrame:GetName())
@@ -590,6 +588,7 @@ function MyAccountant:updateFrame()
         bottomButtonClickHandler(button1)
       end)
 
+      bottomButton1:SetSize(100, 0)
       bottomButton2:SetSize(60, 0)
     elseif button3 == nil then
       bottomButton1:Hide()
@@ -634,6 +633,15 @@ function MyAccountant:updateFrame()
   end
 
   IncomeFrame:SetSize(frameX, frameY)
+
+  -- bottomButton3 is stretched by its LEFT/RIGHT anchors, so without this its own width stays at
+  -- the template's 40px. Clicking the button lays its label out against that stored width, which
+  -- wrapped "Clear session" onto two lines. The bottom panel is inset 5px on each side and starts
+  -- with the 200px money display, then buttons 1 and 2 (hidden ones still take up their width).
+  if self.db.profile.showIncomePanelBottom then
+    local bottomButton3Width = frameX - 10 - 200 - bottomButton1:GetWidth() - bottomButton2:GetWidth()
+    bottomButton3:SetWidth(math.max(bottomButton3Width, 40))
+  end
 
   -- Update header labels
   local income = 0

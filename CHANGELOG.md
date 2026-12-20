@@ -4,6 +4,11 @@
 
 ### Bugfixes
 * On the calendar, MyAccountant's income icon was hidden behind calendar events, so on days with events you couldn't see it or hover over it for the day's income. The icon now sits in the top-right corner of the day, clear of events.
+* Clearing the session didn't update the income panel if it was open, or the minimap tooltip, until you made or spent gold. Both now update straight away.
+* Clicking **Clear session** in the income panel made the button's text wrap onto two lines and spill out of the button. It now stays on one line.
+
+### Other
+* The calendar icons have a thicker black outline and are slightly larger, so they're easier to make out against the calendar's artwork.
 
 ## [v1.17.1](https://github.com/jeany55/MyAccountant/releases/tag/v1.17.1)
 

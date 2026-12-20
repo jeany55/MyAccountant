@@ -68,10 +68,10 @@ function MyAccountant:UpdateCalendar()
 
       if not dayFrame.accountantButton then
         dayFrame.accountantButton = CreateFrame("Button", nil, dayFrame)
-        dayFrame.accountantButton:SetSize(20, 20)
+        dayFrame.accountantButton:SetSize(22, 22)
 
         local accountantTexture = dayFrame.accountantButton:CreateTexture(nil, "OVERLAY")
-        accountantTexture:SetSize(20, 20)
+        accountantTexture:SetSize(22, 22)
         accountantTexture:SetPoint("CENTER")
 
         dayFrame.accountantTexture = accountantTexture
