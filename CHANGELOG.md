@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## [v1.17.3](https://github.com/jeany55/MyAccountant/releases/tag/v1.17.3)
 
 ### Bugfixes
 * On the calendar, MyAccountant's income icon was hidden behind calendar events, so on days with events you couldn't see it or hover over it for the day's income. The icon now sits in the top-right corner of the day, clear of events.
@@ -9,6 +9,10 @@
 
 ### Other
 * The calendar icons have a thicker black outline and are slightly larger, so they're easier to make out against the calendar's artwork.
+
+## [v1.17.2](https://github.com/jeany55/MyAccountant/releases/tag/v1.17.2)
+
+* Updated **Russian** and **Simplified Chinese** localizations
 
 ## [v1.17.1](https://github.com/jeany55/MyAccountant/releases/tag/v1.17.1)
 
@@ -30,6 +34,45 @@
 ### Other
 * If you had the minimap icon turned off, the MyAccountant launcher may now appear in your LibDataBroker display. Hide it there if you don't want it.
 
+## [v1.16.0](https://github.com/jeany55/MyAccountant/releases/tag/v1.16.0)
+
+### New Features
+* In the character options there is now an option to see your total account's balance
+* Added **Mexican Spanish** localization
+
+### Bugfixes
+* Fixed TBC being undetected
+
+## [v1.15.1](https://github.com/jeany55/MyAccountant/releases/tag/v1.15.1)
+
+* Updated **Russian** localization
+
+## [v1.15.0](https://github.com/jeany55/MyAccountant/releases/tag/v1.15.0)
+
+### New Features
+* Added support for WoW Forever
+* Added user profiles - see the new addition in addon options
+
+## [v1.14.5](https://github.com/jeany55/MyAccountant/releases/tag/v1.14.5)
+
+* Updated Ace3 libraries to latest
+
+## [v1.14.4](https://github.com/jeany55/MyAccountant/releases/tag/v1.14.4)
+
+* Updated version compatibility for Midnight 12.1
+
+## [v1.14.3](https://github.com/jeany55/MyAccountant/releases/tag/v1.14.3)
+
+* Updated **Russian** localization
+
+## [v1.14.2](https://github.com/jeany55/MyAccountant/releases/tag/v1.14.2)
+
+* Added **German** localization (thanks LaDzi!)
+
+## [v1.14.1](https://github.com/jeany55/MyAccountant/releases/tag/v1.14.1)
+
+* Updated **Russian** localization
+
 ## [v1.14.0](https://github.com/jeany55/MyAccountant/releases/tag/v1.14.0)
 
 ### New Features
@@ -45,6 +88,14 @@
 * The **Warband Bank** source is added to your tracked sources automatically on first login. If you untick it, it stays unticked.
 * Existing data is not reclassified. Transfers recorded before this update remain under whichever source they were originally filed as, so your historical totals do not shift.
 
+## [v1.13.2](https://github.com/jeany55/MyAccountant/releases/tag/v1.13.2)
+
+* Updated **Russian** localization
+
+## [v1.13.1](https://github.com/jeany55/MyAccountant/releases/tag/v1.13.1)
+
+* Updated version compatibility for Burning Crusade Classic
+
 ## [v1.13.0](https://github.com/jeany55/MyAccountant/releases/tag/v1.13.0)
 
 ### New Features
@@ -56,6 +107,27 @@
 * Tab reordering and line-break configuration have moved to the Tabs subsection in Income Panel options.
 * Gold per hour has been moved above the minimap tooltip selections.
 
+## [v1.12.5](https://github.com/jeany55/MyAccountant/releases/tag/v1.12.5)
+
+* Updated version compatibility for Retail
+
+## [v1.12.4](https://github.com/jeany55/MyAccountant/releases/tag/v1.12.4)
+
+* Updated version compatibility for Mists of Pandaria
+* Fixed Addon settings not opening via `/mya options` or the minimap tooltip options
+
+## [v1.12.3](https://github.com/jeany55/MyAccountant/releases/tag/v1.12.3)
+
+* Updated version compatibility for retail (12.0.5)
+
+## [v1.12.2](https://github.com/jeany55/MyAccountant/releases/tag/v1.12.2)
+
+* Fix week label showing extra day, this is only cosmetic. (Will require tab reset in addon options)
+
+## [v1.12.1](https://github.com/jeany55/MyAccountant/releases/tag/v1.12.1)
+
+* Fixes custom starting day of the week calculation
+
 ## [v1.12.0](https://github.com/jeany55/MyAccountant/releases/tag/v1.12.0)
 
 ### New Features
@@ -65,6 +137,15 @@
 
 ### Other
 * Data migration from legacy storage format is performed automatically on first login. You will need to log in on each faction on each realm to migrate all your data.
+
+## [v1.11.2](https://github.com/jeany55/MyAccountant/releases/tag/v1.11.2)
+
+* Updated Ace3 libraries to latest
+
+## [v1.11.1](https://github.com/jeany55/MyAccountant/releases/tag/v1.11.1)
+
+* All info will automatically refresh on startup so it doesn't say 'Loading' until you get income/outcome
+* Code improvements
 
 ## [v1.11.0](https://github.com/jeany55/MyAccountant/releases/tag/v1.11.0)
 
